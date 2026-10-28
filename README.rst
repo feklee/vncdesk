@@ -19,8 +19,8 @@ Optional arguments, here ``nikke.fig``, are passed to the startup script which
 may pass it on to an application:
 
 .. image:: screenshot.png
-   :height: 2304px
-   :width: 1152px
+   :width: 2304px
+   :height: 1152px
    :alt: Screenshot
    :target: screenshot.png
 
